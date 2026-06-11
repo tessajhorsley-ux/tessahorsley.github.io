@@ -1,0 +1,173 @@
+/* Tessa Horsley | Section 01 | June 10, 2026 */
+/* Custom scratch page stylesheet - created from scratch, no Bootstrap */
+
+/* =====================
+   ELEMENT SELECTORS
+===================== */
+
+body {
+  font-family: 'Palatino Linotype', serif;
+  background-color: #1a1a2e;
+  color: #f0e6ff;
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  font-size: 42px;
+  color: #ff79c6;
+  text-align: center;
+  font-family: 'Georgia', serif;
+}
+
+h2 {
+  font-size: 26px;
+  color: #ff79c6;
+  border-bottom: 2px solid #ff79c6;
+  padding-bottom: 6px;
+  font-family: 'Georgia', serif;
+}
+
+h4 {
+  color: #f8c8e8;
+  text-align: center;
+  font-weight: normal;
+  font-size: 18px;
+  font-family: 'Palatino Linotype', serif;
+}
+
+p {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #f0e6ff;
+}
+
+a {
+  color: #ff79c6;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+ul, ol {
+  line-height: 2.2;
+  color: #f0e6ff;
+}
+
+img {
+  border-radius: 12px;
+  border: 3px solid #ff79c6;
+  display: block;
+  margin: 10px auto;
+}
+
+iframe {
+  display: block;
+  margin: 20px auto;
+  border-radius: 12px;
+  border: 3px solid #ff79c6;
+  max-width: 100%;
+}
+
+/* =====================
+   DIV SELECTORS
+===================== */
+
+/* Div 1 - Navigation */
+.scratch-nav {
+  background-color: #2d1b4e;
+  padding: 14px 20px;
+  text-align: center;
+}
+
+.scratch-nav a {
+  color: #ff79c6;
+  margin: 0 16px;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.scratch-nav a:hover {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+/* Div 2 - Hero */
+.scratch-hero {
+  background-color: #6b2d6b;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+/* Div 3 - Section links */
+.scratch-links {
+  text-align: center;
+  background-color: #2d1b4e;
+  padding: 14px;
+}
+
+.scratch-links a {
+  margin: 0 14px;
+  font-size: 16px;
+  color: #ff79c6;
+}
+
+.scratch-links a:hover {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+/* Div 4 - Content sections */
+.scratch-section {
+  max-width: 800px;
+  margin: 30px auto;
+  background-color: #2d1b4e;
+  border-radius: 16px;
+  padding: 28px 36px;
+  border: 2px solid #ff79c6;
+}
+
+/* Div 5 - Back to top link */
+.scratch-back {
+  display: block;
+  text-align: right;
+  font-size: 13px;
+  color: #ff79c6;
+  margin-top: 10px;
+}
+
+/* Div 6 - Trivia button */
+.trivia-btn {
+  display: inline-block;
+  background-color: #ff79c6;
+  color: #1a1a2e;
+  padding: 12px 28px;
+  border-radius: 8px;
+  font-size: 18px;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.trivia-btn:hover {
+  background-color: #ffffff;
+  color: #1a1a2e;
+  text-decoration: none;
+}
+
+/* Div 7 - Footer */
+.scratch-footer {
+  background-color: #2d1b4e;
+  color: #ff79c6;
+  text-align: center;
+  padding: 16px;
+  margin-top: 40px;
+}
+
+.scratch-footer p {
+  color: #ff79c6;
+  margin: 0;
+} 
